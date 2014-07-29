@@ -1,1 +1,1 @@
-Welcome to the content-type-standards wiki!
+* [General Post Metadata](https://github.com/justintadlock/content-type-standards/wiki/Post-Metadata)
