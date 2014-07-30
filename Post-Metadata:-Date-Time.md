@@ -10,22 +10,26 @@
 ### Date
 
 * Meta key: `_{$post_type}_date`
-* Meta value: `0000-00-00`
+* Meta format: `yyyy-mm-dd`
 
 ### Year
 
 * Meta key: `_{$post_type}_year`
-* Meta value: `0000`
+* Meta format: `yyyy`
 
 ### Time
 
 * Meta key: `_{$post_type}_time`
-* Meta value: `00:00:00`
+* Meta format: `00:00:00`
 
 ### Datetime
 
 * Meta key: `_{$post_type}_datetime`
-* Meta value: `0000-00-00 00:00:00`
+* Meta format: `yyyy-mm-dd 00:00:00`
+
+### Epoch
+* Meta key: `_{$post_type}_datetime_epoch`
+* Meta format: `0000000000`
 
 ## Dates are spread over time zones.
 
@@ -34,7 +38,7 @@ If dates are spread over two or more time zones it's advised to use the UTC date
 ### Datetime UTC
 
 * Meta key: `_{$post_type}_datetime_utc`
-* Meta value: `0000-00-00 00:00:00`
+* Meta format: `yyyy-mm-dd 00:00:00`
 
 ### Time UTC
 
