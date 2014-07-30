@@ -4,7 +4,7 @@ This is the proposed standard for portfolios and how plugins should handle them.
 
 ## Post type
 
-* `project`
+* `portfolio_project`
 
 ## Taxonomies
 
