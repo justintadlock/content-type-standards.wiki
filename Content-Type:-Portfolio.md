@@ -8,13 +8,13 @@ This is the proposed standard for portfolios and how plugins should handle them.
 
 ## Taxonomies
 
-### Category
+### Project Type
 
 This is a general-purpose, hierarchical taxonomy for portfolio projects.
 
-* Taxonomy name: `portfolio_category`
+* Taxonomy name: `portfolio_type`
 
-### Tag
+### Project Tag
 
 This is a general-purpose, non-hierarchical taxonomy for portfolio projects.
 
