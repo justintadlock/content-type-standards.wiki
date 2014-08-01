@@ -2,6 +2,8 @@
 
 This is the proposed standard for portfolios and how plugins should handle them.  It is an incomplete standard and pending further discussion.
 
+You can find the most current standard in code form here: https://github.com/justintadlock/content-type-standards/tree/master/portfolio
+
 ## Post type
 
 * `portfolio_project`
@@ -23,13 +25,6 @@ This is a general-purpose, non-hierarchical taxonomy for portfolio projects.
 ## Metadata
 
 Note that all metadata doesn't necessarily have to be used by all plugins.  This is simply a standard so that plugin authors will know exactly how to name and format their metadata.
-
-### Project Media
-
-This meta key can have single or multiple values.  Each value would either be an ID to represent and media attachment or a string for embedding.
-
-* Meta key: `_project_media`
-* Meta value: `0` (attachment ID) or `http://youtube.com/xafadfa` (string)
 
 ### Project URL
 
