@@ -22,6 +22,12 @@ This is a general-purpose, non-hierarchical taxonomy for portfolio projects.
 
 * Taxonomy name: `portfolio_tag`
 
+### Post Format
+
+Plugins may optionally include support for core WP's post format taxonomy.
+
+* Taxonomy name: `post_format`
+
 ## Metadata
 
 Note that all metadata doesn't necessarily have to be used by all plugins.  This is simply a standard so that plugin authors will know exactly how to name and format their metadata.
