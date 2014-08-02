@@ -10,11 +10,11 @@ You can find the most current standard in code form here: https://github.com/jus
 
 ## Taxonomies
 
-### Project Type
+### Project Category
 
 This is a general-purpose, hierarchical taxonomy for portfolio projects.
 
-* Taxonomy name: `portfolio_type`
+* Taxonomy name: `portfolio_category`
 
 ### Project Tag
 
