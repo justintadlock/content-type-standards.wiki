@@ -32,6 +32,13 @@ Plugins may optionally include support for core WP's post format taxonomy.
 
 Note that all metadata doesn't necessarily have to be used by all plugins.  This is simply a standard so that plugin authors will know exactly how to name and format their metadata.
 
+### Featured Image
+
+Plugins may choose to enable the WordPress featured image functionality to allow the user to upload a featured image for their project.  Plugins should use core WP functionality for handling this feature.
+
+* Meta key: `_thumbnail_id`
+* Meta value: `100` (image attachment ID)
+
 ### Project URL
 
 This meta key represents a URL to another Web site or page for the particular project.
@@ -66,3 +73,17 @@ Location of the project if it exists.
 
 * Meta key: `_project_location`
 * Meta value: `City, State/Province, Country` (text string)
+
+## Other Data
+
+### Project Title
+
+Portfolio project titles should be saved in the standard `post_title` field.
+
+### Project Content
+
+Portfolio project content should be saved in the standard `post_content` field.  This may include text, images, and/or other media.
+
+### Project Excerpt
+
+Plugins may optionally add support for excerpts.  This data would be saved in the standard `post_excerpt` field.
