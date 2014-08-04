@@ -2,13 +2,19 @@
 
 This is the proposed standard for testimonials and how plugins should handle them. It is an incomplete standard and pending further discussion.
 
+## Issues / Tickets
+
+The following is a list of issues related to the testimonials standard.
+
+* [#12 - Testimonials Standard](https://github.com/justintadlock/content-type-standards/issues/12)
+
 ## Post Types
 
 * `testimonial`
 
 ## Taxonomies
 
-??
+* `testimonial_category`
 
 ## Metadata
 
