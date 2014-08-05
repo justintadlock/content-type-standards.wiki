@@ -1,4 +1,4 @@
-This is standard for portfolios and how plugins should handle them.  This standard was discussed and decided upon via [#7 Portfolio Standard](https://github.com/justintadlock/content-type-standards/issues/2).
+This is standard for portfolios and how plugins should handle them.  This standard was discussed and decided upon via [#2 Portfolio Standard](https://github.com/justintadlock/content-type-standards/issues/2).
 
 You can find the most current standard in code form here: https://github.com/justintadlock/content-type-standards/tree/master/portfolio
 
