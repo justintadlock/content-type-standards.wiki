@@ -2,7 +2,9 @@ This is standard for portfolios and how plugins should handle them.  This standa
 
 You can find the most current standard in code form here: https://github.com/justintadlock/content-type-standards/tree/master/portfolio
 
-## WordPress Plugins that follow this standard
+## WordPress Plugins
+
+The following is a list of WordPress plugins that follow this standard.
 
 * No plugins yet.
 
