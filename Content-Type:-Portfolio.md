@@ -2,12 +2,6 @@ This is standard for portfolios and how plugins should handle them.  This standa
 
 You can find the most current standard in code form here: https://github.com/justintadlock/content-type-standards/tree/master/portfolio
 
-## WordPress Plugins
-
-The following is a list of WordPress plugins that follow this standard.
-
-* No plugins yet.
-
 ## Post type
 
 * `portfolio_project`
@@ -91,3 +85,7 @@ Portfolio project content should be saved in the standard `post_content` field. 
 ### Project Excerpt
 
 Plugins may optionally add support for excerpts.  This data would be saved in the standard `post_excerpt` field.
+
+## WordPress Plugins
+
+See [plugins which follow this standard](https://github.com/justintadlock/content-type-standards/wiki/Plugin-Support#portfolios).
