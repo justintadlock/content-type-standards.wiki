@@ -52,3 +52,7 @@ Plugins should use the standard post content field (`post_content`) for storing 
 ### Testimonial Date
 
 Plugins should use the post date in the case that they want to have specific testimonial dates.
+
+## WordPress Plugins
+
+See [plugins which follow this standard](https://github.com/justintadlock/content-type-standards/wiki/Plugin-Support#testimonials).
