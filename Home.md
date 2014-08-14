@@ -11,6 +11,6 @@
 	* [Date/Time](https://github.com/justintadlock/content-type-standards/wiki/Post-Metadata:-Date-Time)
 
 ## Reserved Names
-* [Reserved Post Type Names]()
+* [Reserved Post Type Names](https://github.com/justintadlock/content-type-standards/wiki/Reserved-Post-Type-Names)
 * [Reserved Taxonomy Names](https://github.com/justintadlock/content-type-standards/wiki/Reserved-Taxonomy-Names)
-* [Reserved Post Metadata Names]()
+* [Reserved Post Metadata Names](https://github.com/justintadlock/content-type-standards/wiki/Reserved-Post-Metadata-Names)
