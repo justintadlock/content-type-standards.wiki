@@ -1,0 +1,1 @@
+* _thumbnail_id - Used for Featured Image
