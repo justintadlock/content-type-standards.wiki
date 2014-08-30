@@ -1,5 +1,7 @@
 This is an incomplete standard for recipes.
 
+Follow the discussion for this standard: [#20 Recipe Standard](https://github.com/justintadlock/content-type-standards/issues/20).
+
 ## Post Types
 
 * `recipe`
