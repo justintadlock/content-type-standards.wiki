@@ -27,7 +27,7 @@ Take a look at the source of [`register_meta()`](https://github.com/WordPress/Wo
 	if ( is_callable( $auth_callback ) )
 		add_filter( "auth_{$meta_type}_meta_{$meta_key}", $auth_callback, 10, 6 );
 
-There is a filter that allows altering the `$auth_callback` (above 4th) argument. It only triggers when the 4th arg/the callback are set, which is `null` per default. So when you actually have registered a meta value using `register_meta()`, you should use `__return_false` when you have a Metabox and `__return_true` when you have none (and therefore give access to the data via the Custom Fields default Metabox).
+There is a filter that allows altering the `$auth_callback` (above 4th) argument. It only triggers when the 4th arg/the callback are set, which is `null` per default and switches to `true`/`false` depending on if there is an underscore as first char present. So when you actually have registered a meta value using `register_meta()`, you should use `__return_false` when you have a Metabox and `__return_true` when you have none (and therefore give access to the data via the Custom Fields default Metabox).
 
 To **restrict access** to a meta key by **role or capability**, you can take a look at the [`map_meta_cap()`](https://github.com/WordPress/WordPress/blob/f6fd6e09b19d01c6342f0df39ff4fa35983bed8e/wp-includes/capabilities.php#L1195-L1225) function that handles access per role (used by core when registering roles):
 
@@ -45,6 +45,8 @@ To **restrict access** to a meta key by **role or capability**, you can take a l
 			$caps[] = $cap;
 		}
 		break;
+
+_(Keep in mind that this only works when you used `post` as meta type when registering the meta data using `register_meta()`.)_
 
 There is the the `auth_post_meta_{$meta_key}` filter that allows very fine grained control over access to a post meta value. Attach callbacks there instead. The arguments are the following:
 
