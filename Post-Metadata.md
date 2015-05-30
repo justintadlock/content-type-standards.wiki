@@ -13,7 +13,7 @@ Post Metadata standards for general use across multiple post types.
 
 ### Meta data keys and the `_`/underscore _Prefix_
 
-Using a meta name/key like `_my_meta_name`, _hides_ the meta key from _every_ user as it does **not** appear in the default _Custom Fields_ Metabox. Instead you should use the 4th argument when registering meta data, the `auth_callback` to
+Using a meta name/key like `_my_meta_name`, _hides_ the meta key from _every_ user as it does **not** appear in the default _Custom Fields_ Metabox. Instead you should use the 4th argument when registering meta data (using `register_meta()`), the `auth_callback` to
 
 * restrict access to meta data for specific user roles
 * hide the field from the _Custom Fields_ Metabox when you are **using a Metabox**
