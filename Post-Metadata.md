@@ -46,7 +46,7 @@ To **restrict access** to a meta key by **role or capability**, you can take a l
 		}
 		break;
 
-_(Keep in mind that this only works when you used `post` as *[*capability type**](https://codex.wordpress.org/Function_Reference/register_post_type) when registering a post type.)_
+_(Keep in mind that this only works when you used `post` as [**capability type**](https://codex.wordpress.org/Function_Reference/register_post_type) when registering a post type.)_
 
 There is the the `auth_post_meta_{$meta_key}` filter that allows very fine grained control over access to a post meta value. Attach callbacks there instead. The arguments are the following:
 
