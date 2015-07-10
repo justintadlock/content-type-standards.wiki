@@ -20,7 +20,7 @@ Note that all metadata doesn't necessarily have to be used by all plugins. This 
 
 The primary method for getting the person's image is to use their email address to display their avatar/Gravatar via the `get_avatar()` function.
 
-* Meta key: `testimonial_email`
+* Meta key: `email`
 * Meta value: `example@example.com` (email address)
 
 The secondary method of getting a person's image is to use the standard featured image functionality.  Some plugins may opt to only use this method rather than checking for an avatar.  This method should use core WP's featured image functionality.
@@ -32,7 +32,7 @@ The secondary method of getting a person's image is to use the standard featured
 
 This meta key is for linking to the person who made the testimonial, such as the person's Web site or the Web page where the original testimonial was written.
 
-* Meta key: `testimonial_url`
+* Meta key: `url`
 * Meta value: `http://example.com` (URL)
 
 ## Other data
