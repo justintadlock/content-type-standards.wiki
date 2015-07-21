@@ -1,1 +1,1 @@
-* "year" - can cause some date queries to break - [Source](http://wordpress.stackexchange.com/questions/60705/wordpress-not-respecting-template-hierarchy-fetches-index-php-instead-of-single/60956#60956)
+* `year` - can cause some date queries to break - [Source](http://wordpress.stackexchange.com/questions/60705/wordpress-not-respecting-template-hierarchy-fetches-index-php-instead-of-single/60956#60956)
